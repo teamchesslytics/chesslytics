@@ -83,3 +83,13 @@ The color scale communicates the material-loss value, not the number of occurren
 
 - Main feature dossier: `AI_TEAM/IDEAS/player-profiles-leaderboards.md`
 - Notion: [Player Profiles & Leaderboards](https://app.notion.com/p/446933524b29818ba6a8d3745f18a0b5)
+
+## Update — 31 December 2026: connected recapture rule
+
+The owner selected **Option B** for determining whether a material gain belongs to the same exchange/tactical sequence as an earlier material loss:
+
+- A recapture may count as part of the same connected sequence even when the player captures a **different opposing piece** from the one that originally captured the player's piece.
+- This is allowed only when Stockfish identifies a **direct tactical connection** between the original material loss and the later material gain.
+- An unrelated later opponent blunder must not retroactively offset an earlier material loss.
+- This decision refines the existing causal-connection requirement; it does not change the confirmed temporal upper bound of two of the player's own half-moves, the material values, or the connected-sequence netting rule.
+- The exact Stockfish-based test for a direct tactical connection remains to be specified and validated.
